@@ -187,7 +187,7 @@ const BrushExampleContent: React.FC<BrushExampleContentProps> = ({
   const option = useMemo<EChartsOption>(() => {
     return {
       title: {
-        text: 'ECharts Brush Example',
+        text: 'Custom Brush',
         left: 'center',
       },
       tooltip: {
@@ -419,7 +419,7 @@ const BrushExampleContent: React.FC<BrushExampleContentProps> = ({
 
   return (
     <div className="card-section">
-      <h2 style={{ marginTop: 0 }}>Brush Example</h2>
+      <h2 style={{ marginTop: 0 }}>Custom Brush</h2>
       <p style={{ marginBottom: 16 }}>
         파란색 또는 빨간색 버튼을 누른 다음, 차트 위에서 드래그하여 브러쉬 영역을 만드세요.
         <br />
@@ -547,7 +547,7 @@ const BrushExample: React.FC = () => {
           alignItems: 'center',
         }}
       >
-        <h2 style={{ marginTop: 0, marginBottom: 0 }}>Brush Example</h2>
+        <h2 style={{ marginTop: 0, marginBottom: 0 }}>Custom Brush</h2>
         <Button type="primary" size="large" onClick={showModal}>
           Open as Modal
         </Button>
@@ -564,7 +564,7 @@ const BrushExample: React.FC = () => {
       />
 
       <Modal
-        title="Brush Example - Modal View"
+        title="Custom Brush - Modal View"
         open={isModalOpen}
         onCancel={handleModalClose}
         footer={null}
