@@ -40,8 +40,6 @@ const LegendClickChart: React.FC = () => {
           data: ['매출', '수익'],
           itemGap: 24,
           selected: {
-            '매출': true,
-            '수익': true,
             '방문자': false,
             '비용': false,
           },
@@ -53,8 +51,6 @@ const LegendClickChart: React.FC = () => {
           data: ['방문자', '비용'],
           itemGap: 24,
           selected: {
-            '매출': true,
-            '수익': true,
             '방문자': false,
             '비용': false,
           },
