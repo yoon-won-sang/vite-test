@@ -1,0 +1,9 @@
+.jobkorea-grid-container .ag-header-cell {
+  background-color: #f0f5ff !important;
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+.jobkorea-grid-container .ag-row-hover {
+  background-color: #e6f7ff !important;
+}

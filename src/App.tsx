@@ -42,6 +42,7 @@ import TableDiff from './components/TableDiff'
 import ScoreGridExample from './components/ScoreGridExample'
 import ColorSelectExample from './components/ColorSelectExample'
 import LegendClickChart from './components/LegendClickChart'
+import JobKoreaGrid from './components/JobKoreaGrid'
 import type { Employee, EmployeeFormValues } from './types/employee'
 import './App.css'
 import Sidebar from './components/Sidebar'
@@ -51,7 +52,7 @@ function App() {
   const [localRows, setLocalRows] = useState<Employee[]>([])
   const [searchText, setSearchText] = useState('')
   const [gridApi, setGridApi] = useState<GridApi | null>(null)
-  const [activeTab, setActiveTab] = useState('grouped-header')
+  const [activeTab, setActiveTab] = useState('jobkorea')
 
   const queryResult = useQuery<Employee[]>({
     queryKey: ['employees'],
@@ -408,6 +409,12 @@ function App() {
       label: '레전드 클릭',
       icon: <BarChartOutlined />,
       children: <LegendClickChart />,
+    },
+    {
+      key: 'jobkorea',
+      label: '잡코리아 SI/JAVA/React 구인',
+      icon: <BarChartOutlined />,
+      children: <JobKoreaGrid />,
     },
   ]
 

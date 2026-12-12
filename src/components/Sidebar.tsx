@@ -40,6 +40,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeKey, onNavigate, collapsed, onC
     'sso-iframe-popup': 'SsoIframePopup.tsx',
     'color-select': 'ColorSelectExample.tsx',
     'legend-click': 'LegendClickChart.tsx',
+    'jobkorea': 'JobKoreaGrid.tsx',
   }
 
   const getMenuItem = (key: string, label: string, icon: React.ReactNode): NonNullable<MenuProps['items']>[number] => ({
@@ -98,6 +99,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeKey, onNavigate, collapsed, onC
         getMenuItem('modal-demo', 'zustand 모달 예제', <SettingOutlined />),
         getMenuItem('sso-iframe-popup', 'SSO iframe 팝업', <SettingOutlined />),
         getMenuItem('color-select', '컬러 셀렉트', <BgColorsOutlined />),
+        getMenuItem('jobkorea', '잡코리아 SI/JAVA/React 구인', <BarChartOutlined />),
       ],
     },
   ]
